@@ -1,3 +1,36 @@
+# Dockers Daily V3.1 — Vercel-ready Android PWA
+
+This version fixes Vercel deployment by using static files in `public/` plus serverless functions in `api/`.
+
+## Deploy on Vercel
+
+1. Upload this folder to GitHub. Make sure the repository root contains `package.json`, `vercel.json`, `public/`, `api/`, and `lib/`.
+2. In Vercel, choose **New Project** and import that GitHub repository.
+3. Framework Preset: **Other**.
+4. Build Command: leave blank.
+5. Output Directory: leave blank.
+6. Install Command: leave blank or use `npm install`.
+7. Add environment variables:
+
+```env
+MOCK_AI=true
+```
+
+For live AI later, change to:
+
+```env
+MOCK_AI=false
+ANTHROPIC_API_KEY=your_key_here
+ANTHROPIC_MODEL=claude-sonnet-4-6
+```
+
+8. Deploy. Open `/api/health` on the deployed URL to confirm it is working.
+9. Open the main Vercel URL in Android Chrome and choose **Add to Home screen** or **Install app**.
+
+## Common Not Found Fix
+
+If Vercel shows Not Found, the files were probably uploaded inside an extra nested folder. The Vercel project root must directly contain `public`, `api`, `lib`, `package.json`, and `vercel.json`.
+
 # Dockers Daily V3 — Android AI Intelligence Hub
 
 A phone-first Progressive Web App for Fremantle Dockers daily content, built to run on Android through Chrome and install to the home screen.

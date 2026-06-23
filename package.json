@@ -1,7 +1,7 @@
 {
-  "name": "dockers-daily-app-v3",
-  "version": "3.0.0",
-  "description": "Fremantle Dockers AI Intelligence Hub PWA for Android",
+  "name": "dockers-daily-app-v3-vercel",
+  "version": "3.1.0",
+  "description": "Fremantle Dockers AI Intelligence Hub PWA - Vercel ready",
   "type": "module",
   "scripts": {
     "start": "node server.mjs",
@@ -10,5 +10,5 @@
   "engines": {
     "node": ">=18"
   },
-  "keywords": ["fremantle", "dockers", "afl", "pwa", "android", "ai"]
+  "keywords": ["fremantle", "dockers", "afl", "pwa", "android", "ai", "vercel"]
 }

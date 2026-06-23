@@ -1,0 +1,14 @@
+{
+  "name": "dockers-daily-app-v3",
+  "version": "3.0.0",
+  "description": "Fremantle Dockers AI Intelligence Hub PWA for Android",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "MOCK_AI=true node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["fremantle", "dockers", "afl", "pwa", "android", "ai"]
+}
